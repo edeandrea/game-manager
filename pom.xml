@@ -12,7 +12,7 @@
 		<datafaker.version>3.0.0</datafaker.version>
 		<jgit.version>4.0.0</jgit.version>
 		<lineawesome.version>2.1.0</lineawesome.version>
-		<mapstruct.version>1.6.3</mapstruct.version>
+		<mapstruct.version>1.7.0</mapstruct.version>
 		<maven.compiler.release>25</maven.compiler.release>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
